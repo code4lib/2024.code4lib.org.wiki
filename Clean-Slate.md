@@ -9,6 +9,7 @@ High-level outline:
 1. Configure Google Analytics
 1. Clone the wiki
 1. Set up DNS
+1. Set up GitHub Pages
 
 ## Copy the Repo
 
@@ -117,5 +118,11 @@ Note that a lot of the internal links within the wiki (e.g. in the \_Sidebar.md 
 
 ## 9. Setup the CNAME
 
+Note: in 2024, we did not need to set up DNS. Former website group chair Derek Zoladz noted "We set up DNS for several years in advance... back in 2021, I think".
+
 1. Ask whomever stewards the code4lib.org domain to setup the conference year's subdomain (usually Ryan Wick of Oregon State)
 2. Once the domain has been set up, in the repo's GitHub settings go to **Options** > **GitHub Pages** > **Custom domain** and then enter the domain
+
+## 10. GitHub Pages
+
+You may need to enable GitHub pages under the repo's settings > [Pages](https://github.com/code4lib/2024.code4lib.org/settings/pages). Use **Source** "Deploy from a branch" and **Branch** = main at the root directory. When you save these settings for the first time, GitHub will check the DNS for the site's domain and obtain a TLS certificate for it which takes up to 15 minutes. Once that's complete, we can select the **Enforce HTTPS** checkbox.
